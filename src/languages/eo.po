@@ -228,7 +228,7 @@ msgid ""
 msgstr ""
 "Kopiu la ĉi-suban tekston kaj algluu ĝin sur la titolan kaj/aŭ aŭtorrajtan "
 "paĝon de via presaĵo aŭ prezentaĵo, aŭ en la liston de kreintoj de via "
-"aŭdvidaĵo. "
+"aŭdvidaĵo."
 
 #: static-templates/static-chooser.php:321
 msgid "Plain Text"
