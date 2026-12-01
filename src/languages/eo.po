@@ -131,7 +131,7 @@ msgid ""
 "code."
 msgstr ""
 "Tio helpas aliulojn atribui vian verkon al vi kaj kompletigas maŝinlegeblan "
-"kodon. "
+"kodon."
 
 #: static-templates/static-chooser.php:198
 msgid "Title of work"
