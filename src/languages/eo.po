@@ -203,7 +203,7 @@ msgstr "Riĉa teksto"
 #: static-templates/static-chooser.php:301
 #: static-templates/static-chooser.php:328
 msgid "full tool name"
-msgstr "Plena nomo de la ilo"
+msgstr "plena nomo de la ilo"
 
 #: static-templates/static-chooser.php:285
 #: static-templates/static-chooser.php:305
