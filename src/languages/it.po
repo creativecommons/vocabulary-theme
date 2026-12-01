@@ -307,7 +307,9 @@ msgstr ""
 "copyright, oppure complessa quanto integrare le informazioni sulla licenza "
 "sul proprio sito web utilizzando il codice HTML associato con la particolare"
 " licenza. Raccomandiamo fortemente di includere un link alla licenza "
-"applicabile (es, https://creativecommons.org/licenses/by/4.0/)."
+"applicabile (es, <a href=\"https://creativecommons.org/licenses/by/4.0/\" "
+"target=\"_blank\" rel=\"noopener "
+"noreferrer\">https://creativecommons.org/licenses/by/4.0/</a>)."
 
 #: static-templates/static-chooser.php:357
 msgid "What should I consider?"
