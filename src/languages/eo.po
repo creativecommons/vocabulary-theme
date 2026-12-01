@@ -209,7 +209,7 @@ msgstr "plena nomo de la ilo"
 #: static-templates/static-chooser.php:305
 #: static-templates/static-chooser.php:332
 msgid "generic mark"
-msgstr "komuna marko"
+msgstr "ĝemerala marko"
 
 #: static-templates/static-chooser.php:287
 #: static-templates/static-chooser.php:307
