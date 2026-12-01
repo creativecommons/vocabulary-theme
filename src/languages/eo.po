@@ -103,7 +103,7 @@ msgid ""
 "hereby voluntarily elect to apply it to this work."
 msgstr ""
 "Mi legis kaj komprenis la regulojn kaj intencitan juran efikon de CC0, kaj "
-"ĉi-maniere libervole decidas apliki ĝin al ĉi tiu verko. "
+"ĉi-maniere libervole decidas apliki ĝin al ĉi tiu verko."
 
 #: static-templates/static-chooser.php:169
 msgid "Confirm that CC Licensing is appropriate"
