@@ -454,7 +454,7 @@ msgstr ""
 
 #: static-templates/static-chooser.php:430
 msgid "This work has been marked as dedicated to the public domain."
-msgstr "Ĉi tiu verko estis markita kiel dediĉita al la publikaĵaro. "
+msgstr "Ĉi tiu verko estis markita kiel dediĉita al la publikaĵaro."
 
 #: static-templates/static-chooser.php:434
 #: static-templates/static-chooser.php:462
