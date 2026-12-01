@@ -179,7 +179,7 @@ msgid ""
 "marking."
 msgstr ""
 "Elektu la specon de verko por ricevi taŭgan permesilan kodon aŭ markadon por"
-" publikaĵo. "
+" publikaĵo."
 
 #: static-templates/static-chooser.php:268
 msgid "Website"
