@@ -193,7 +193,7 @@ msgid ""
 msgstr ""
 "Se vi disponigas aŭ markas unu verkon, algluu la kodon apud ĝin. Se vi "
 "disponigas aŭ markas la tutan paĝon aŭ blogon, vi povas alglui la kodon ĉe "
-"la malsupro de la paĝo. "
+"la malsupro de la paĝo."
 
 #: static-templates/static-chooser.php:274
 msgid "Rich Text"
