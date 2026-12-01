@@ -383,8 +383,8 @@ msgid ""
 "Noncommercial means not primarily intended for or directed towards "
 "commercial advantage or monetary compensation."
 msgstr ""
-"Nekomerca signifas ne ĉefe intencita aŭ direktita al komerca avantaĝo aŭ "
-"mona kompenso."
+"Nekomerca uzo signifas uzon ne ĉefe intencitan aŭ direktitan al komerca "
+"avantaĝo aŭ mona kompenso."
 
 #: static-templates/static-chooser.php:384
 msgid "Distributed on Same Terms (SA/ShareAlike)"
