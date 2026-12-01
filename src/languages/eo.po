@@ -431,9 +431,9 @@ msgid ""
 msgstr ""
 "Se vi ŝatus subtenon de aliaj uzantoj por ekscii la plej bonan manieron uzi "
 "ĉi tiun rimedon aŭ elekti la plej bonan juran ilon por vi, vi povas fariĝi "
-"parto de la Komunumo de la Krea Komunaĵo per plenigo de la <a "
-"href=\"https://docs.google.com/forms/d/e/1FAIpQLSf2HY_wHq5SlgP_0U0ZWQKGXKwocNhm_vCPY34bUQrQ_hWoAQ/viewform?usp=dialog\">Akcepta"
-" Formularo de la Komunumo de la Krea Komunaĵo</a>. Vi verŝajne ricevos "
+"parto de la Komunumo de la Krea Komunaĵo plenigante la <a "
+"href=\"https://docs.google.com/forms/d/e/1FAIpQLSf2HY_wHq5SlgP_0U0ZWQKGXKwocNhm_vCPY34bUQrQ_hWoAQ/viewform?usp=dialog\">Akceptan"
+" Formularon de la Komunumo de la Krea Komunaĵo</a>. Vi verŝajne ricevos "
 "inviton al nia babilplatformo Zulip ene de 5–10 labortagoj."
 
 #: static-templates/static-chooser.php:420
