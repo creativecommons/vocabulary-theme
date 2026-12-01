@@ -283,7 +283,7 @@ msgstr ""
 " ke vi marku ilin per la <a href=\"https://creativecommons.org/about/pdm\" "
 "target=\"_blank\" rel=\"noopener noreferrer\">Publikaĵa Marko</a>. Se vi "
 "posedas la rajtojn pri verko, sed ŝatus publikaĵigi ĝin, vi povas uzi la "
-"Elektilon por elekti CC0. "
+"Elektilon por elekti CC0."
 
 #: static-templates/static-chooser.php:352
 msgid "How to apply a Creative Commons license"
