@@ -496,7 +496,7 @@ msgstr ""
 "permesas al ili la materialon distribui, aliigi, adapti kaj krei ties "
 "devenaĵojn en iu ajn datenportilo aŭ dosierformo, eĉ por komercaj celoj. Se "
 "aliuloj la materialon aliigas, adaptas aŭ kreas ties devenaĵojn, ili devas "
-"disponigi la modifitan materialon laŭ identaj reguloj. "
+"disponigi la modifitan materialon laŭ identaj reguloj."
 
 #: static-templates/static-chooser.php:515
 msgid "Creative Commons Attribution-NoDerivatives 4.0 International"
