@@ -524,7 +524,7 @@ msgid ""
 msgstr ""
 "Ĉi tiu permesilo postulas, ke reuzantoj atribuu la verkon al la kreinto. Ĝi "
 "permesas al ili la materialon distribui, aliigi, adapti kaj krei ties "
-"devenaĵojn en iu ajn datenportilo aŭ dosierformo, nur por nekomercaj celoj. "
+"devenaĵojn en iu ajn datenportilo aŭ dosierformo, nur por nekomercaj celoj."
 
 #: static-templates/static-chooser.php:596
 msgid ""
