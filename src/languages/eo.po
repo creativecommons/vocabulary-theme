@@ -388,7 +388,7 @@ msgstr ""
 
 #: static-templates/static-chooser.php:384
 msgid "Distributed on Same Terms (SA/ShareAlike)"
-msgstr "Distribuata laŭ samaj reguloj (SA/Samkondiĉe)"
+msgstr "Distribuado laŭ samaj reguloj (SA/Samkondiĉe)"
 
 #: static-templates/static-chooser.php:385
 #: static-templates/static-chooser.php:494
