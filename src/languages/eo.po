@@ -348,7 +348,7 @@ msgstr "Kion signifas la piktogramoj?"
 msgid "The icons represent key features of the different CC license options: "
 msgstr ""
 "La piktogramoj prezentas ĉefajn trajtojn de la diversaj permesilaj opcioj de"
-" la Krea Komunaĵo:"
+" la Krea Komunaĵo: "
 
 #: static-templates/static-chooser.php:371
 msgid "Attribution Required (BY)"
