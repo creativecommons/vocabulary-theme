@@ -415,10 +415,7 @@ msgid ""
 "You can find a full list of our <a href=\"https://creativecommons.org/faq/\""
 " target=\"_blank\" rel=\"noopener noreferrer\">frequently asked "
 "questions</a> on our site."
-msgstr ""
-"Vi povas trovi plenan liston de niaj <a "
-"href=\"https://creativecommons.org/faq/\" target=\"_blank\" rel=\"noopener "
-"noreferrer\">oftaj demandoj</a> en nia retejo. "
+msgstr "Vi povas trovi plenan liston de niaj oftaj demandoj en nia retejo."
 
 #: static-templates/static-chooser.php:398
 msgid ""
