@@ -61,7 +61,7 @@ msgstr "Permesilo"
 
 #: static-templates/static-chooser.php:58
 msgid "choose a license"
-msgstr "elektu permesilon "
+msgstr "elektu permesilon"
 
 #: static-templates/static-chooser.php:80
 msgid "Require attribution for your work?"
