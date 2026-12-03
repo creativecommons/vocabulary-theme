@@ -1,0 +1,580 @@
+# Copyright (C) 2026 the Creative Commons team; possumbilities, Timid Robot
+# This file is distributed under the MIT License.
+# Translators:
+# Jocelyn Miyara, 2026
+# Sara Lovell, 2026
+# 
+msgid ""
+msgstr ""
+"Project-Id-Version: CC Vocabulary Theme 2.9\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/vocabulary-theme\n"
+"POT-Creation-Date: 2026-09-23T20:38:10+00:00\n"
+"PO-Revision-Date: 2026-10-02 20:34+0000\n"
+"Last-Translator: Sara Lovell, 2026\n"
+"Language-Team: French (https://app.transifex.com/creativecommons/teams/11342/fr/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fr\n"
+"Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
+"X-Domain: chooser\n"
+"X-Generator: WP-CLI 2.11.0\n"
+
+#: static-templates/static-chooser.php:7
+msgid "Choose a License for Your Work"
+msgstr "Choisissez une licence pour votre œuvre"
+
+#: static-templates/static-chooser.php:10
+msgid "Follow the steps to select the appropriate license for your work."
+msgstr ""
+"Suivez les étapes pour sélectionner la licence appropriée pour votre œuvre."
+
+#: static-templates/static-chooser.php:11
+msgid "This site does not store any information."
+msgstr "Ce site ne stocke aucune information."
+
+#: static-templates/static-chooser.php:25
+msgid "Do you know which license you need?"
+msgstr "Savez-vous de quelle licence vous avez besoin ?"
+
+#: static-templates/static-chooser.php:31
+#: static-templates/static-chooser.php:84
+#: static-templates/static-chooser.php:102
+#: static-templates/static-chooser.php:119
+#: static-templates/static-chooser.php:136
+msgid "Yes"
+msgstr "Oui"
+
+#: static-templates/static-chooser.php:36
+#: static-templates/static-chooser.php:89
+#: static-templates/static-chooser.php:107
+#: static-templates/static-chooser.php:124
+#: static-templates/static-chooser.php:141
+msgid "No"
+msgstr "Non"
+
+#: static-templates/static-chooser.php:54
+msgid "Which license do you need?"
+msgstr "De quelle licence avez-vous besoin ?"
+
+#: static-templates/static-chooser.php:56
+msgid "License"
+msgstr "Licence"
+
+#: static-templates/static-chooser.php:58
+msgid "choose a license"
+msgstr "Choisissez une licence"
+
+#: static-templates/static-chooser.php:80
+msgid "Require attribution for your work?"
+msgstr "Exiger l'attribution de votre œuvre ?"
+
+#: static-templates/static-chooser.php:98
+msgid "Allow others to use your work commercially?"
+msgstr "Autoriser les autres à utiliser votre œuvre à des fins commerciales ?"
+
+#: static-templates/static-chooser.php:115
+msgid "Allow others to remix, adapt, or build upon your work?"
+msgstr "Autoriser les autres à remixer, adapter ou développer votre œuvre ?"
+
+#: static-templates/static-chooser.php:132
+msgid ""
+"Require adaptions of your work to be licensed under the same CC license?"
+msgstr ""
+"Exiger que les adaptations de votre œuvre soient diffusées sous la même "
+"licence CC ?"
+
+#: static-templates/static-chooser.php:151
+msgid "Waive your copyright"
+msgstr "Renoncer à vos droits d'auteur"
+
+#: static-templates/static-chooser.php:156
+msgid ""
+"I hereby waive all copyright and related or neighboring rights together with"
+" all associated claims and causes of action with respect to this work to the"
+" extent possible under the law."
+msgstr ""
+"Par la présente, je renonce à tous droits d’auteur ainsi qu’aux droits "
+"connexes ou voisins, et à toute réclamation ou action en justice y "
+"afférentes, concernant cette œuvre, dans toute la mesure permise par la loi."
+
+#: static-templates/static-chooser.php:161
+msgid ""
+"I have read and understand the terms and intended legal effect of CC0, and "
+"hereby voluntarily elect to apply it to this work."
+msgstr ""
+"J’ai lu et je comprends les conditions ainsi que les effets juridiques visés"
+" par CC0 ; je choisis donc volontairement de l’appliquer à cette œuvre."
+
+#: static-templates/static-chooser.php:169
+msgid "Confirm that CC Licensing is appropriate"
+msgstr "Confirmez que l'octroi d'une licence CC est approprié"
+
+#: static-templates/static-chooser.php:173
+msgid "I own or have authority to license the work."
+msgstr ""
+"Je détiens les droits sur cette œuvre ou suis autorisé à la concéder sous "
+"licence."
+
+#: static-templates/static-chooser.php:178
+msgid "I have read and understand the terms of the license."
+msgstr "J'ai lu et compris les conditions de la licence."
+
+#: static-templates/static-chooser.php:183
+msgid "I understand that CC licensing is not revocable."
+msgstr "Je comprends qu'une licence CC est irrévocable."
+
+#: static-templates/static-chooser.php:193
+msgid "Attribution details (optional)"
+msgstr "Informations d'attribution (facultatif)"
+
+#: static-templates/static-chooser.php:195
+msgid ""
+"This helps others attribute your work to you, and fills in machine-readable "
+"code."
+msgstr ""
+"Cela aide les autres à vous attribuer correctement votre œuvre et remplit "
+"les métadonnées lisibles par machine."
+
+#: static-templates/static-chooser.php:198
+msgid "Title of work"
+msgstr "Titre de l'œuvre"
+
+#: static-templates/static-chooser.php:203
+msgid "Creator of work"
+msgstr "Auteur(e) de l'œuvre"
+
+#: static-templates/static-chooser.php:208
+msgid "Link to work"
+msgstr "Lien vers l'œuvre"
+
+#: static-templates/static-chooser.php:213
+msgid "Link to Creator Profile"
+msgstr "Lien vers le profil du créateur"
+
+#: static-templates/static-chooser.php:218
+msgid "Year of creation"
+msgstr "Année de création"
+
+#: static-templates/static-chooser.php:227
+msgid "Title of recommended tool (read only)"
+msgstr "Titre de l’outil recommandé (lecture seule)"
+
+#: static-templates/static-chooser.php:232
+msgid "URL of recommended tool (read only)"
+msgstr "URL de l’outil recommandé (lecture seule)"
+
+#: static-templates/static-chooser.php:249
+msgid "Waiting for required fields..."
+msgstr "En attente des champs obligatoires..."
+
+#: static-templates/static-chooser.php:253
+msgid "Recommended Choice"
+msgstr "Choix recommandé"
+
+#: static-templates/static-chooser.php:262
+msgid "Mark Your Work"
+msgstr "Marquez votre œuvre"
+
+#: static-templates/static-chooser.php:263
+msgid ""
+"Choose the kind of work to get appropriate license code or public domain "
+"marking."
+msgstr ""
+"Choisissez le type d'œuvre afin d'obtenir le code de licence ou le marquage "
+"du domaine public approprié."
+
+#: static-templates/static-chooser.php:268
+msgid "Website"
+msgstr "Site web"
+
+#: static-templates/static-chooser.php:270
+msgid ""
+"If you are licensing or marking one work, paste the code next to it. If you "
+"are licensing or marking the whole page or blog, you can paste the code at "
+"the bottom of the page."
+msgstr ""
+"Si vous appliquez une licence ou un marquage à une seule œuvre, collez le "
+"code à côté de celle-ci. Si vous l'appliquez à une page ou un blogue entier,"
+" vous pouvez coller le code au bas de la page."
+
+#: static-templates/static-chooser.php:274
+msgid "Rich Text"
+msgstr "Texte enrichi"
+
+#: static-templates/static-chooser.php:281
+#: static-templates/static-chooser.php:301
+#: static-templates/static-chooser.php:328
+msgid "full tool name"
+msgstr "nom complet de l'outil"
+
+#: static-templates/static-chooser.php:285
+#: static-templates/static-chooser.php:305
+#: static-templates/static-chooser.php:332
+msgid "generic mark"
+msgstr "marquage générique"
+
+#: static-templates/static-chooser.php:287
+#: static-templates/static-chooser.php:307
+#: static-templates/static-chooser.php:334
+msgid "Copy"
+msgstr "Copie"
+
+#: static-templates/static-chooser.php:315
+msgid "Print Work or Media"
+msgstr "Œuvre imprimée ou média"
+
+#: static-templates/static-chooser.php:317
+msgid ""
+"Copy the text below and paste it on the title and/or copyright page of your "
+"print work or presentation, or in the credits of your media."
+msgstr ""
+"Copiez le texte ci-dessous et collez-le sur la page de titre ou de droits "
+"d'auteur de votre œuvre imprimée ou présentation, ou dans le générique de "
+"votre média."
+
+#: static-templates/static-chooser.php:321
+msgid "Plain Text"
+msgstr "Texte brut"
+
+#: static-templates/static-chooser.php:343
+msgid "Confused? Need Help?"
+msgstr "Vous avez des questions ? Besoin d'aide ?"
+
+#: static-templates/static-chooser.php:346
+msgid "What are Creative Commons licenses?"
+msgstr "Que sont les licences Creative Commons ?"
+
+#: static-templates/static-chooser.php:347
+msgid ""
+"Creative Commons licenses are legal tools that help you grant copyright "
+"permissions to the general public. Our CC legal tools include <a "
+"href=\"https://creativecommons.org/licenses/\" target=\"_blank\" "
+"rel=\"noopener noreferrer\">six different licenses</a> and <a "
+"href=\"https://creativecommons.org/share-your-work/public-domain/cc0/\" "
+"target=\"_blank\" rel=\"noopener noreferrer\">one public domain dedication "
+"tool</a>. It is important to specify which one of the 7 legal tools you are "
+"applying to your material. The license chooser can help you decide which "
+"license is right for you."
+msgstr ""
+"Les licences Creative Commons sont des outils juridiques qui vous permettent"
+" d'accorder au grand public des autorisations d'utilisation des oeuvres dont"
+" vous détenez les droits d'auteur. Nos outils juridiques comprennent <a "
+"href=\"https://creativecommons.org/licenses/\" target=\"_blank\" "
+"rel=\"noopener noreferrer\">six licences différentes</a> ainsi <a "
+"href=\"https://creativecommons.org/share-your-work/public-domain/cc0/\" "
+"target=\"_blank\" rel=\"noopener noreferrer\">qu'un outil de transfert vers "
+"le domaine public</a>. Il est important de préciser lequel des sept outils "
+"juridiques vous appliquez à votre œuvre. Le Sélecteur de licences peut vous "
+"aider à déterminer la licence qui vous convient le mieux."
+
+#: static-templates/static-chooser.php:348
+msgid ""
+"CC licenses may be applied to any type of copyrightable work. The only types"
+" of works for which CC does not recommend its licenses are computer software"
+" and hardware, where we recommend a standard free software license instead. "
+"For works that are already in the public domain we recommend that you mark "
+"them with the <a href=\"https://creativecommons.org/about/pdm\" "
+"target=\"_blank\" rel=\"noopener noreferrer\">Public Domain Mark</a>. If you"
+" hold the rights to a work but would like to place it into the public "
+"domain, you can use the Chooser to select CC0."
+msgstr ""
+"Les licences CC peuvent être appliquées à tout type d'œuvre protégée par le "
+"droit d'auteur. Les seuls types d'œuvres pour lesquels Creative Commons ne "
+"recommande pas ses licences sont les logiciels et le matériel informatique, "
+"pour lesquels nous recommandons plutôt l'utilisation d'une licence standard "
+"de logiciel libre. Pour les œuvres qui appartiennent déjà au domaine public,"
+" nous recommandons d'utiliser la <a "
+"href=\"https://creativecommons.org/about/pdm\" target=\"_blank\" "
+"rel=\"noopener noreferrer\">Marque du Domaine Public (Public Domain "
+"Mark)</a>. Si vous détenez les droits sur une œuvre mais souhaitez la placer"
+" dans le domaine public, vous pouvez utiliser le Sélecteur afin de choisir "
+"CC0."
+
+#: static-templates/static-chooser.php:352
+msgid "How to apply a Creative Commons license"
+msgstr "Comment appliquer une licence Creative Commons"
+
+#: static-templates/static-chooser.php:353
+msgid ""
+"You can license your work by marking it with the specific CC license you "
+"choose. This marking can be as simple as a bit of text stating the license "
+"in a copyright notice, or as complex as embedding the license information on"
+" your website using the HTML code associated with the particular license. We"
+" strongly recommend including a link to the applicable license (e.g., <a "
+"href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" "
+"rel=\"noopener "
+"noreferrer\">https://creativecommons.org/licenses/by/4.0/</a>)."
+msgstr ""
+"Vous pouvez appliquer une licence à votre œuvre en l'identifiant avec la "
+"licence CC de votre choix. Cette indication peut être aussi simple qu'un "
+"texte dans la mention de droit d'auteur ou aussi complète que l'intégration "
+"des informations de licence au moyen du code HTML correspondant. Nous "
+"recommandons vivement d'inclure un lien vers la licence applicable (par "
+"exemple : <a href=\"https://creativecommons.org/licenses/by/4.0/\" "
+"target=\"_blank\" rel=\"noopener "
+"noreferrer\">https://creativecommons.org/licenses/by/4.0/</a>)."
+
+#: static-templates/static-chooser.php:357
+msgid "What should I consider?"
+msgstr "Que dois-je prendre en compte ?"
+
+#: static-templates/static-chooser.php:358
+msgid ""
+"As a creator licensing a work, among <a "
+"href=\"https://wiki.creativecommons.org/wiki/Considerations_for_licensors_and_licensees#Considerations_for_licensors\""
+" target=\"_blank\" rel=\"noopener noreferrer\">other considerations</a>, you"
+" should:"
+msgstr ""
+"En tant que créateur accordant une licence <a "
+"href=\"https://wiki.creativecommons.org/wiki/Considerations_for_licensors_and_licensees#Considerations_for_licensors\""
+" target=\"_blank\" rel=\"noopener noreferrer\">sur une œuvre</a>, gardez "
+"notamment à l'esprit:"
+
+#: static-templates/static-chooser.php:360
+msgid "Remember that once you have applied a CC license, you cannot revoke it"
+msgstr "qu'une licence CC est irrévocable une fois appliquée"
+
+#: static-templates/static-chooser.php:361
+msgid "Choose your license based on how you want the material to be used"
+msgstr ""
+"Choisissez votre licence selon les usages que vous souhaitez autoriser"
+
+#: static-templates/static-chooser.php:362
+msgid "Let people know how to credit you (or whether you want credit at all)"
+msgstr ""
+"indiquez la manière dont vous souhaitez être crédité(e) (ou si vous ne "
+"souhaitez pas l'être)"
+
+#: static-templates/static-chooser.php:367
+msgid "What do the icons mean?"
+msgstr "Que signifient les icônes ?"
+
+#: static-templates/static-chooser.php:368
+msgid "The icons represent key features of the different CC license options: "
+msgstr ""
+"Les icônes représentent les principales caractéristiques des licences CC:"
+
+#: static-templates/static-chooser.php:371
+msgid "Attribution Required (BY)"
+msgstr "Attribution (BY)"
+
+#: static-templates/static-chooser.php:372
+#: static-templates/static-chooser.php:458
+#: static-templates/static-chooser.php:489
+#: static-templates/static-chooser.php:526
+#: static-templates/static-chooser.php:562
+#: static-templates/static-chooser.php:606
+#: static-templates/static-chooser.php:653
+msgid "Credit must be given to you, the creator."
+msgstr "le crédit doit vous être accordé. "
+
+#: static-templates/static-chooser.php:376
+msgid "Commercial Use Not Allowed (NC/NonCommercial)"
+msgstr "Pas d'Utilisation Commerciale (NC)"
+
+#: static-templates/static-chooser.php:378
+#: static-templates/static-chooser.php:568
+#: static-templates/static-chooser.php:612
+#: static-templates/static-chooser.php:659
+msgid "Only noncommercial use of your work is permitted."
+msgstr "Seules les utilisations non commerciales sont autorisées"
+
+#: static-templates/static-chooser.php:379
+#: static-templates/static-chooser.php:569
+#: static-templates/static-chooser.php:613
+#: static-templates/static-chooser.php:660
+msgid ""
+"Noncommercial means not primarily intended for or directed towards "
+"commercial advantage or monetary compensation."
+msgstr ""
+"Une utilisation non commerciale est une utilisation qui n'est pas "
+"principalement destinée à un avantage commercial ou à une compensation "
+"financière."
+
+#: static-templates/static-chooser.php:384
+msgid "Distributed on Same Terms (SA/ShareAlike)"
+msgstr "Partage dans les Mêmes Conditions (SA/ShareAlike)"
+
+#: static-templates/static-chooser.php:385
+#: static-templates/static-chooser.php:494
+#: static-templates/static-chooser.php:619
+msgid "Adaptations must be shared under the same terms."
+msgstr "Les adaptations doivent être partagées sous les mêmes conditions. "
+
+#: static-templates/static-chooser.php:389
+msgid "Modifying Not Allowed (ND/NoDerivatives)"
+msgstr "Pas de Modification (ND/NoDerivatives)"
+
+#: static-templates/static-chooser.php:390
+#: static-templates/static-chooser.php:531
+#: static-templates/static-chooser.php:666
+msgid "No derivatives or adaptations of your work are permitted."
+msgstr "Les œuvres dérivées ou adaptations ne sont pas autorisées."
+
+#: static-templates/static-chooser.php:396
+msgid "What if I have other questions?"
+msgstr "Et si j'ai d'autres questions ?"
+
+#: static-templates/static-chooser.php:397
+msgid ""
+"You can find a full list of our <a href=\"https://creativecommons.org/faq/\""
+" target=\"_blank\" rel=\"noopener noreferrer\">frequently asked "
+"questions</a> on our site."
+msgstr ""
+"Vous trouverez la liste complète de notre <a "
+"href=\"https://creativecommons.org/faq/\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">foire aux questions</a> sur notre site. "
+
+#: static-templates/static-chooser.php:398
+msgid ""
+"If you would like peer support in learning the best way to utilize this "
+"resource or choosing the best legal tool for you, you can become a part of "
+"CC’s Community by filling out the <a "
+"href=\"https://docs.google.com/forms/d/e/1FAIpQLSf2HY_wHq5SlgP_0U0ZWQKGXKwocNhm_vCPY34bUQrQ_hWoAQ/viewform?usp=dialog\">Creative"
+" Commons Community Intake Form</a>. You should receive an invitation to our "
+"chat platform, Zulip, in 5-10 business days.."
+msgstr ""
+"Si vous souhaitez profiter du soutien de la communauté pour apprendre à "
+"utiliser cet outil ou choisir l'instrument juridique qui vous convient, vous"
+" pouvez rejoindre <a "
+"href=\"https://docs.google.com/forms/d/e/1FAIpQLSf2HY_wHq5SlgP_0U0ZWQKGXKwocNhm_vCPY34bUQrQ_hWoAQ/viewform?usp=dialog\">la"
+" communauté Creative Commons en remplissant le formulaire</a>. Vous recevrez"
+" une invitation à notre plateforme de discussion Zulip sous 5 à 10 jours "
+"ouvrés."
+
+#: static-templates/static-chooser.php:420
+msgid "CC0 1.0 Universal"
+msgstr "CC0 1.0 Universel"
+
+#: static-templates/static-chooser.php:424
+msgid ""
+"By marking the work with a CC0 public domain dedication, the creator is "
+"giving up their copyright and allowing reusers to distribute, remix, adapt, "
+"and build upon the material in any medium or format, even for commercial "
+"purposes."
+msgstr ""
+"En appliquant à cette œuvre le transfert vers le domaine public CC0, son "
+"auteur(e) renonce à ses droits d'auteur et autorise toute personne à "
+"distribuer, remixer, adapter et développer le contenu sur tout support ou "
+"dans tout format, y compris à des fins commerciales."
+
+#: static-templates/static-chooser.php:430
+msgid "This work has been marked as dedicated to the public domain."
+msgstr "Cette œuvre a été identifiée comme appartenant au domaine public."
+
+#: static-templates/static-chooser.php:434
+#: static-templates/static-chooser.php:462
+#: static-templates/static-chooser.php:498
+#: static-templates/static-chooser.php:535
+#: static-templates/static-chooser.php:576
+#: static-templates/static-chooser.php:623
+#: static-templates/static-chooser.php:670
+msgid "See the License Deed"
+msgstr "Voir le résumé explicatif de la licence"
+
+#: static-templates/static-chooser.php:448
+msgid "Creative Commons Attribution 4.0 International"
+msgstr "Creative Commons Attribution 4.0 International"
+
+#: static-templates/static-chooser.php:452
+msgid ""
+"This license requires that reusers give credit to the creator. It allows "
+"reusers to distribute, remix, adapt, and build upon the material in any "
+"medium or format, even for commercial purposes."
+msgstr ""
+"Cette licence exige que les réutilisateurs accordent le crédit approprié au "
+"créateur. Elle permet de distribuer, remixer, adapter et développer le "
+"contenu sur tout support ou dans tout format, y compris à des fins "
+"commerciales."
+
+#: static-templates/static-chooser.php:479
+msgid "Creative Commons Attribution-ShareAlike 4.0 International"
+msgstr ""
+"Creative Commons Attribution – Partage dans les mêmes conditions 4.0 "
+"International"
+
+#: static-templates/static-chooser.php:483
+msgid ""
+"This license requires that reusers give credit to the creator. It allows "
+"reusers to distribute, remix, adapt, and build upon the material in any "
+"medium or format, even for commercial purposes. If others remix, adapt, or "
+"build upon the material, they must license the modified material under "
+"identical terms."
+msgstr ""
+"Cette licence exige que les réutilisateurs accordent le crédit approprié au "
+"créateur. Elle permet de distribuer, remixer, adapter et développer le "
+"contenu sur tout support ou dans tout format, y compris à des fins "
+"commerciales. Si une personne modifie, adapte ou transforme l'œuvre, elle "
+"doit diffuser l'œuvre modifiée sous les mêmes conditions."
+
+#: static-templates/static-chooser.php:515
+msgid "Creative Commons Attribution-NoDerivatives 4.0 International"
+msgstr "Creative Commons Attribution – Pas de Modification 4.0 International"
+
+#: static-templates/static-chooser.php:519
+msgid ""
+"This license requires that reusers give credit to the creator. It allows "
+"reusers to copy and distribute the material in any medium or format in "
+"unadapted form only, even for commercial purposes."
+msgstr ""
+"Cette licence exige que les réutilisateurs accordent le crédit approprié au "
+"créateur. Elle permet de copier et redistribuer le contenu sur tout support "
+"ou dans tout format, uniquement dans sa forme originale, y compris à des "
+"fins commerciales."
+
+#: static-templates/static-chooser.php:552
+msgid "Creative Commons Attribution-NonCommercial 4.0 International"
+msgstr ""
+"Creative Commons Attribution – Pas d'Utilisation Commerciale 4.0 "
+"International"
+
+#: static-templates/static-chooser.php:556
+msgid ""
+"This license requires that reusers give credit to the creator. It allows "
+"reusers to distribute, remix, adapt, and build upon the material in any "
+"medium or format, for noncommercial purposes only."
+msgstr ""
+"Cette licence exige que les réutilisateurs accordent le crédit approprié au "
+"créateur. Elle permet de distribuer, remixer, adapter et développer le "
+"contenu sur tout support ou dans tout format, uniquement à des fins non "
+"commerciales."
+
+#: static-templates/static-chooser.php:596
+msgid ""
+"Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International"
+msgstr ""
+"Creative Commons Attribution – Pas d'Utilisation Commerciale – Partage dans "
+"les Mêmes Conditions 4.0 International"
+
+#: static-templates/static-chooser.php:600
+msgid ""
+"This license requires that reusers give credit to the creator. It allows "
+"reusers to distribute, remix, adapt, and build upon the material in any "
+"medium or format, for noncommercial purposes only. If others modify or adapt"
+" the material, they must license the modified material under identical "
+"terms."
+msgstr ""
+"Cette licence exige que les réutilisateurs accordent le crédit approprié au "
+"créateur. Elle permet de distribuer, remixer, adapter et développer le "
+"contenu sur tout support ou dans tout format, uniquement à des fins non "
+"commerciales. Si le contenu est modifié ou adapté, il doit être partagé sous"
+" les mêmes conditions."
+
+#: static-templates/static-chooser.php:643
+msgid ""
+"Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International"
+msgstr ""
+"Creative Commons Attribution – Pas d'Utilisation Commerciale – Pas de "
+"Modification 4.0 International"
+
+#: static-templates/static-chooser.php:647
+msgid ""
+"This license requires that reusers give credit to the creator. It allows "
+"reusers to copy and distribute the material in any medium or format in "
+"unadapted form and for noncommercial purposes only."
+msgstr ""
+"Cette licence exige que les réutilisateurs accordent le crédit approprié au "
+"créateur. Elle permet de copier et de redistribuer le contenu sur tout "
+"support ou dans tout format, uniquement dans sa forme originale et à des "
+"fins non commerciales."
