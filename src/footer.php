@@ -1,18 +1,6 @@
 <footer>
     <a class="identity-logo" href="/">Creative Commons</a>
 
-    <div class="search">
-        <form method="get" id="" name="" class="" action="<?php echo esc_url( home_url( '/' ) ); ?>">
-            <label for="s" class="search-label">Search Creative Commons</label>
-            <input type="text" value="" name="s" class="" id="s" placeholder="Search">
-            <!-- <input type="submit" value="submit" id="" class=""> -->
-
-            <button class="icon-attach fa-search">submit</button>
-
-            <!-- <div class="icon-replace fa-search">hmmm</div> -->
-        </form>
-    </div>
-
     <nav class="footer-menu" aria-label="Footer menu">
         <ul>
             <li><a href="/who-we-are">Who we are</a></li>
