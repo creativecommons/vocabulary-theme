@@ -94,7 +94,7 @@
                         <li><a href="/support/donor-faq">Donor FAQ</a></li>
                     </ul>
                 </li>
-                 <li class="search">
+                <li class="search">
                     <button class="expand-search icon-attach fa-search">expand search</button>
                 </li>
                 <li><a class="donate" href="https://giving.gofundme.com/campaign/778218/donate?c_src=website&c_src2=button">Donate</a></li>
