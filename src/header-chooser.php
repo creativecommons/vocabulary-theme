@@ -124,10 +124,9 @@
         </nav>
         
         <div class="search-panel">
-        <form action="<?php echo esc_url( home_url( '/' ) ); ?>" method="post" id="" name="" class="" target="_blank">
-            <label for="search" class="search-label">Search Creative Commons</label>
-            <input type="text" value="" name="" class="" id="search" placeholder="Search">
-            <!-- <input type="submit" value="submit" id="" class=""> -->
+        <form method="get" id="" name="" class="" action="<?php echo esc_url( home_url( '/' ) ); ?>">
+            <label for="s" class="search-label">Search Creative Commons</label>
+            <input type="text" value="" name="s" class="" id="s" placeholder="Search">
 
             <button>Submit</button>
         </form>
