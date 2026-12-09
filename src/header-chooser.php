@@ -115,10 +115,23 @@
                         <li><a href="/support/donor-faq">Donor FAQ</a></li>
                     </ul>
                 </li>
+                <li class="search">
+                    <button class="expand-search icon-attach fa-search">expand search</button>
+                </li>
                 <li><a class="donate" href="https://giving.gofundme.com/campaign/778218/donate?c_src=website&c_src2=button">Donate</a></li>
                 <!-- <li><a class="donate" href="#">Support Us</a></li> -->
             </ul>
         </nav>
+        
+        <div class="search-panel">
+        <form action="<?php echo esc_url( home_url( '/' ) ); ?>" method="post" id="" name="" class="" target="_blank">
+            <label for="search" class="search-label">Search Creative Commons</label>
+            <input type="text" value="" name="" class="" id="search" placeholder="Search">
+            <!-- <input type="submit" value="submit" id="" class=""> -->
+
+            <button>Submit</button>
+        </form>
+        </div>
     </div>
 
 </header>
